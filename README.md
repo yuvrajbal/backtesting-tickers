@@ -1,0 +1,1 @@
+bunch of strategies for buy sell
